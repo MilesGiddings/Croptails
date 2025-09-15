@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b07o2kcvnh3lb"
-path="res://.godot/imported/basic_character_spritesheet.png-78b678e88e1c70dd0e0fec8d7a543507.ctex"
+path="res://.godot/imported/basic_character_spritesheet.png-2201fc649f079fbb664a29c8420997bf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/game/Characters/basic_character_spritesheet.png"
-dest_files=["res://.godot/imported/basic_character_spritesheet.png-78b678e88e1c70dd0e0fec8d7a543507.ctex"]
+source_file="res://assets/game/characters/basic_character_spritesheet.png"
+dest_files=["res://.godot/imported/basic_character_spritesheet.png-2201fc649f079fbb664a29c8420997bf.ctex"]
 
 [params]
 

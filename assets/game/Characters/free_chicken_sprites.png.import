@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dgp76gqrostot"
-path="res://.godot/imported/free_chicken_sprites.png-3959c7dc8e0f02e79eb63d3432badf5f.ctex"
+path="res://.godot/imported/free_chicken_sprites.png-3412dd2f42c15e3f17baad1a01274ce2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/game/Characters/free_chicken_sprites.png"
-dest_files=["res://.godot/imported/free_chicken_sprites.png-3959c7dc8e0f02e79eb63d3432badf5f.ctex"]
+source_file="res://assets/game/characters/free_chicken_sprites.png"
+dest_files=["res://.godot/imported/free_chicken_sprites.png-3412dd2f42c15e3f17baad1a01274ce2.ctex"]
 
 [params]
 
